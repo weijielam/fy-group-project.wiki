@@ -6,7 +6,13 @@ Architecture:
 
 - Backend: Flask 
 - Frontend: React
-- Use Node.js v8.9.4
+
+Dependencies
+- Ubuntu 16.04 LTS
+- Node.js v8.9.4
+- NPM 5.6.0
+- Python 3
+- pip
 
 ## Links
 [Slack Group](https://fygroupproject.slack.com/messages/C8TFYFN3S/files/F8VK3UYGH/)
