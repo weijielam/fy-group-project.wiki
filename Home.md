@@ -19,5 +19,6 @@ Dependencies
 
 [Asana Board](https://app.asana.com/-/login?u=/0/534208553214702/board)
 
+[Group 7 - Release Notes](https://docs.google.com/spreadsheets/d/12RHXiG6QDIj1VHxJqxwbzso41reSFXt6M8Zon3hG2FQ/edit?usp=sharing)
 ## Testing
 USE INCOGNITO MODE
