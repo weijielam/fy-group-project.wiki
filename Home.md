@@ -28,5 +28,5 @@ USE INCOGNITO MODE
 ## Git Commands
 Tagging
 ```
-git tag -l "version name"
+git tag -a v1.4 -m "my version 1.4"
 ```
