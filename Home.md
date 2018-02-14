@@ -24,3 +24,9 @@ Dependencies
 [Documents Folder](https://drive.google.com/open?id=1uOJp7BmmnhSiehChhTQ4g31FL0iUB2ET)
 ## Testing
 USE INCOGNITO MODE
+
+## Git Commands
+Tagging
+```
+git tag -l "version name"
+```
